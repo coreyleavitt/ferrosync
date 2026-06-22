@@ -38,7 +38,7 @@ jobs:
       version: ${{ steps.version.outputs.version }}
       commit_sha: ${{ steps.version.outputs.commit_sha }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - uses: dtolnay/rust-toolchain@stable
 
@@ -157,7 +157,7 @@ jobs:
             artifact: ferrosync-${{ needs.prepare-version.outputs.version }}-windows-x86_64
 
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: ${{ needs.prepare-version.outputs.commit_sha }}
 
